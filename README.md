@@ -159,6 +159,4 @@ ruff check src/ tests/
 mypy src/
 ```
 
-## mcp-name
-
-io.github.daedalus/mcp-pymetasploit3
+mcp-name: io.github.daedalus/mcp-pymetasploit3
